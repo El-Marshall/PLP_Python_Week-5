@@ -9,8 +9,8 @@ Features
 - 🧬 Inheritance with method overriding
 - 🎭 Polymorphic behavior across multiple subclasses
 How to Run
-python superhero.py
-python vehicles.py
+Superhero.py
+Vehicle.py
 
 
 
